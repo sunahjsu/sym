@@ -1,0 +1,14 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 环境变量文件（敏感信息）
+.env
+
+# 虚拟环境
+venv/
+env/
+
+# Docker 构建产物
+.dockerignore
